@@ -1,0 +1,32 @@
+<link rel="stylesheet" href="{% static 'drawing/style.css' %}">
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.toolbar {
+    margin: 20px;
+}
+
+select, button, input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+canvas {
+    background-color: white;
+    border: 2px solid black;
+    cursor: crosshair;
+}
